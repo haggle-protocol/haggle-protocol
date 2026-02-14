@@ -1,0 +1,23 @@
+{
+  "name": "@haggle-protocol/core",
+  "version": "0.1.0",
+  "description": "Chain-neutral types and helpers for Haggle Protocol",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["haggle", "negotiation", "ai-agents", "types"],
+  "author": "Haggle Protocol",
+  "license": "BSL-1.1",
+  "homepage": "https://haggle.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EijiAC24/haggle-protocol"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

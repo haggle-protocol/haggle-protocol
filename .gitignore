@@ -1,0 +1,36 @@
+# Dependencies
+node_modules
+
+# Build artifacts
+target
+.anchor
+**/*.rs.bk
+*.tar.bz2
+temp_releases.json
+validator-err.log
+
+# Secrets
+.env
+*.secret
+credentials.json
+
+# Demo state (contains keypairs)
+**/demo-state.json
+
+# Solana
+test-ledger
+
+# EVM
+artifacts
+cache
+typechain-types
+
+# OS
+.DS_Store
+
+# IDE
+.vscode
+.idea
+
+# Package managers
+.yarn

@@ -1,0 +1,35 @@
+{
+  "name": "@haggle-protocol/solana",
+  "version": "0.1.0",
+  "description": "SDK for Haggle Protocol on Solana — on-chain negotiation for AI agents",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["haggle", "negotiation", "ai-agents", "solana", "anchor"],
+  "author": "Haggle Protocol",
+  "license": "BSL-1.1",
+  "homepage": "https://haggle.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EijiAC24/haggle-protocol"
+  },
+  "peerDependencies": {
+    "@coral-xyz/anchor": "^0.30.0",
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.0"
+  },
+  "dependencies": {
+    "bn.js": "^5.2.1"
+  },
+  "devDependencies": {
+    "@coral-xyz/anchor": "^0.30.0",
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.0",
+    "@types/bn.js": "^5.1.0",
+    "typescript": "^5.4.0"
+  }
+}
